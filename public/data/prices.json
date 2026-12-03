@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T01:38:29.781Z",
+  "updatedAt": "2026-12-03T06:36:03.502Z",
   "fx": {
     "scale": 100,
     "rate": 3.6095,
@@ -13,10 +13,10 @@
   },
   "raw": {
     "likomastRu": {
-      "pack": 841,
+      "pack": 893.9,
       "source": "megapteka.ru",
       "url": "https://megapteka.ru/smolensk/catalog/akusherstvo-ginekologiya-43/likomast-kaps-n-43543",
-      "title": "Ликомаст капсулы 30 шт., цены от 841 ₽ в аптеках Смоленска, показания, побочные действия, отзывы | Мегаптека"
+      "title": "Ликомаст капсулы 30 шт., цены от 893.9 ₽ в аптеках Смоленска, показания, побочные действия, отзывы | Мегаптека"
     },
     "baktistatinRu": {
       "pack": 1044,
@@ -25,16 +25,16 @@
       "title": "Бактистатин капсулы 500 мг 60 шт., цены от 1044 ₽, купить в аптеках Смоленска, состав, отзывы, побочные действия | Мегап"
     },
     "probiologRu": {
-      "pack": 1008,
+      "pack": 1006,
       "source": "megapteka.ru",
       "url": "https://megapteka.ru/smolensk/catalog/zabolevaniya-zhkt-52/probiolog-forte-kaps-57090",
-      "title": "ПробиоЛог форте капсулы 30 шт., цены от 1008 ₽ в аптеках Смоленска, показания, побочные действия, аналоги | Мегаптека"
+      "title": "ПробиоЛог форте капсулы 30 шт., цены от 1006 ₽ в аптеках Смоленска, показания, побочные действия, аналоги | Мегаптека"
     },
     "baksetRu": {
-      "pack": 682,
+      "pack": 620,
       "source": "megapteka.ru",
       "url": "https://megapteka.ru/smolensk/catalog/zabolevaniya-zhkt-52/bak-set-forte-kaps-45712",
-      "title": "Бак-сет Форте капсулы 20 шт., цены от 682 ₽, купить в аптеках Смоленска, инструкция по применению, отзывы, побочные дейс"
+      "title": "Бак-сет Форте капсулы 20 шт., цены от 620 ₽, купить в аптеках Смоленска, инструкция по применению, отзывы, побочные дейс"
     },
     "ursosan100Ru": {
       "pack": 1531,
@@ -91,7 +91,7 @@
       "ls": 105672
     },
     "ursosan50By": {
-      "pack": 52.27,
+      "pack": 52.29,
       "source": "tabletka.by",
       "url": "https://tabletka.by/result/?ls=30749",
       "ls": 30749
@@ -103,7 +103,7 @@
       "ls": 18217
     },
     "glsMaxBy": {
-      "pack": 27.18,
+      "pack": 33.03,
       "source": "tabletka.by",
       "url": "https://tabletka.by/result/?ls=119811",
       "ls": 119811
@@ -121,7 +121,7 @@
       "title": "Бронхо-мунал капсулы 7 мг 10 шт., цены от 647 ₽ в аптеках Смоленска, показания, побочные действия, аналоги | Мегаптека"
     },
     "bronhomunal10By": {
-      "pack": 25.3,
+      "pack": 25.05,
       "source": "tabletka.by",
       "url": "https://tabletka.by/result/?ls=1974",
       "ls": 1974
@@ -134,7 +134,7 @@
     },
     "aprilUrs100": {
       "pack": 1516,
-      "regular": 1799,
+      "regular": 1807,
       "source": "009.рф/Апрель",
       "url": "https://009.xn--p1ai/smolensk/product/ursosan_kapsuly_250_mg_n100"
     },
@@ -167,8 +167,8 @@
     {
       "id": "likomast",
       "name": "Ликомаст 60 капс. (2×№30)",
-      "ruRub": 1682,
-      "ruNote": "Мегаптека от 841×2",
+      "ruRub": 1788,
+      "ruNote": "Мегаптека от 893.9×2",
       "byn": 70,
       "byNote": "tabletka.by от 35×2",
       "ruUrl": "https://megapteka.ru/smolensk/catalog/akusherstvo-ginekologiya-43/likomast-kaps-n-43543",
@@ -197,8 +197,8 @@
     {
       "id": "bakset",
       "name": "Бак-Сет Форте 60 (3×№20)",
-      "ruRub": 2046,
-      "ruNote": "Мегаптека от 682×3",
+      "ruRub": 1860,
+      "ruNote": "Мегаптека от 620×3",
       "byn": 84.3,
       "byNote": "tabletka.by от 28,1×3",
       "ruUrl": "https://megapteka.ru/smolensk/catalog/zabolevaniya-zhkt-52/bak-set-forte-kaps-45712",
@@ -209,8 +209,8 @@
       "name": "Урсосан ~180 капс. 250 мг",
       "ruRub": 2879,
       "ruNote": "Апрель клуб: 1516+787+3×192",
-      "byn": 209.08,
-      "byNote": "tabletka.by 4×№50 от 52,27",
+      "byn": 209.16,
+      "byNote": "tabletka.by 4×№50 от 52,29",
       "ruUrl": "https://009.xn--p1ai/smolensk/kupit-ursosan",
       "byUrl": "https://tabletka.by/result/?ls=30749"
     },
@@ -229,8 +229,8 @@
       "name": "Магний хелат (~400 мг элем./день, 2 мес.)",
       "ruRub": 1640,
       "ruNote": "Мегаптека GLS Max №120×2 от 820",
-      "byn": 54.36,
-      "byNote": "GLS Max №120×2, tabletka.by от 27,18",
+      "byn": 66.06,
+      "byNote": "GLS Max №120×2, tabletka.by от 33,03",
       "ruUrl": "https://megapteka.ru/smolensk/catalog/vitaminy-i-mikroelementy-49/magnij-helat-gls-4789514",
       "byUrl": "https://tabletka.by/result/?ls=119811"
     },
@@ -239,14 +239,14 @@
       "name": "Бронхо-мунал 7 мг №30",
       "ruRub": 1792,
       "ruNote": "009.рф/Апрель от 1792",
-      "byn": 75.9,
-      "byNote": "tabletka.by 3×№10 от 25,3 (№30 нет)",
+      "byn": 75.15,
+      "byNote": "tabletka.by 3×№10 от 25,05 (№30 нет)",
       "ruUrl": "https://009.xn--p1ai/smolensk/product/bronho-munal_kapsuly_7_mg_n30",
       "byUrl": "https://tabletka.by/result/?ls=1974"
     }
   ],
   "highlights": {
-    "likomastRuPack": 841,
+    "likomastRuPack": 893.9,
     "baktistatinRu": 1044,
     "aprilUrsosan": 2879,
     "megaUrsosan": 2902,
@@ -256,9 +256,9 @@
     "aprilBakset": 684,
     "likomastBy": 35,
     "baktistatinBy": 67.02,
-    "ursosan50By": 52.27,
-    "glsMaxBy": 27.18,
+    "ursosan50By": 52.29,
+    "glsMaxBy": 33.03,
     "bronhomunal30Ru": 1792,
-    "bronhomunal10By": 25.3
+    "bronhomunal10By": 25.05
   }
 }
