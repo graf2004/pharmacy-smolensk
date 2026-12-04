@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T06:36:03.502Z",
+  "updatedAt": "2026-12-04T14:30:23.929Z",
   "fx": {
     "scale": 100,
     "rate": 3.6095,
@@ -97,7 +97,7 @@
       "ls": 30749
     },
     "ursaklinBy": {
-      "pack": 23.82,
+      "pack": 23.67,
       "source": "tabletka.by",
       "url": "https://tabletka.by/result/?ls=18217",
       "ls": 18217
@@ -109,10 +109,10 @@
       "ls": 119811
     },
     "bronhomunal30Ru": {
-      "pack": 1828,
+      "pack": 1944,
       "source": "megapteka.ru",
       "url": "https://megapteka.ru/smolensk/catalog/immunomodulyatory-60/bronho-munal-kaps-7mg-33337",
-      "title": "Бронхо-мунал капсулы 7 мг 30 шт., цены от 1828 ₽, купить в аптеках Смоленска, инструкция по применению, отзывы, побочные"
+      "title": "Бронхо-мунал капсулы 7 мг 30 шт., цены от 1944 ₽, купить в аптеках Смоленска, инструкция по применению, отзывы, побочные"
     },
     "bronhomunal10Ru": {
       "pack": 647,
@@ -121,7 +121,7 @@
       "title": "Бронхо-мунал капсулы 7 мг 10 шт., цены от 647 ₽ в аптеках Смоленска, показания, побочные действия, аналоги | Мегаптека"
     },
     "bronhomunal10By": {
-      "pack": 25.05,
+      "pack": 25,
       "source": "tabletka.by",
       "url": "https://tabletka.by/result/?ls=1974",
       "ls": 1974
@@ -134,13 +134,13 @@
     },
     "aprilUrs100": {
       "pack": 1516,
-      "regular": 1807,
+      "regular": 1808,
       "source": "009.рф/Апрель",
       "url": "https://009.xn--p1ai/smolensk/product/ursosan_kapsuly_250_mg_n100"
     },
     "aprilUrs50": {
       "pack": 787,
-      "regular": 934,
+      "regular": 936,
       "source": "009.рф/Апрель",
       "url": "https://009.xn--p1ai/smolensk/product/ursosan_kapsuly_250_mg_n50"
     },
@@ -219,8 +219,8 @@
       "name": "Урсосан аналог (дешёвый УДХК)",
       "ruRub": null,
       "ruNote": "—",
-      "byn": 71.46,
-      "byNote": "Урсаклин №60×3, tabletka.by от 23,82",
+      "byn": 71.01,
+      "byNote": "Урсаклин №60×3, tabletka.by от 23,67",
       "ruUrl": null,
       "byUrl": "https://tabletka.by/result/?ls=18217"
     },
@@ -239,8 +239,8 @@
       "name": "Бронхо-мунал 7 мг №30",
       "ruRub": 1792,
       "ruNote": "009.рф/Апрель от 1792",
-      "byn": 75.15,
-      "byNote": "tabletka.by 3×№10 от 25,05 (№30 нет)",
+      "byn": 75,
+      "byNote": "tabletka.by 3×№10 от 25 (№30 нет)",
       "ruUrl": "https://009.xn--p1ai/smolensk/product/bronho-munal_kapsuly_7_mg_n30",
       "byUrl": "https://tabletka.by/result/?ls=1974"
     }
@@ -259,6 +259,6 @@
     "ursosan50By": 52.29,
     "glsMaxBy": 33.03,
     "bronhomunal30Ru": 1792,
-    "bronhomunal10By": 25.05
+    "bronhomunal10By": 25
   }
 }
