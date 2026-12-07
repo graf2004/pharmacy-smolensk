@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T15:24:31.297Z",
+  "updatedAt": "2026-12-07T18:46:35.218Z",
   "fx": {
     "scale": 100,
     "rate": 3.6095,
@@ -49,10 +49,10 @@
       "title": "Урсосан капсулы 250 мг 50 шт., цены от 795 ₽, купить в аптеках Смоленска, инструкция по применению, отзывы, побочные эфф"
     },
     "ursosan10Ru": {
-      "pack": 192,
+      "pack": 185,
       "source": "megapteka.ru",
       "url": "https://megapteka.ru/smolensk/catalog/zabolevaniya-pecheni-i-56/ursosan-kaps-250mg-35546",
-      "title": "Урсосан капсулы 250 мг 10 шт., цены от 192 ₽ в аптеках Смоленска, показания, побочные действия, отзывы | Мегаптека"
+      "title": "Урсосан капсулы 250 мг 10 шт. в аптеках Смоленска | Мегаптека"
     },
     "glsMaxRu": {
       "pack": 538.4,
@@ -103,7 +103,7 @@
       "ls": 18217
     },
     "glsMaxBy": {
-      "pack": 32.35,
+      "pack": 33.03,
       "source": "tabletka.by",
       "url": "https://tabletka.by/result/?ls=119811",
       "ls": 119811
@@ -140,12 +140,12 @@
     },
     "aprilUrs50": {
       "pack": 787,
-      "regular": 936,
+      "regular": 937,
       "source": "009.рф/Апрель",
       "url": "https://009.xn--p1ai/smolensk/product/ursosan_kapsuly_250_mg_n50"
     },
     "aprilUrs10": {
-      "pack": 192,
+      "pack": null,
       "regular": null,
       "source": "009.рф/Апрель",
       "url": "https://009.xn--p1ai/smolensk/product/ursosan_kapsuly_250_mg_n10"
@@ -158,7 +158,7 @@
     },
     "aprilBakset": {
       "pack": 684,
-      "regular": 1027,
+      "regular": 1029,
       "source": "009.рф/Апрель",
       "url": "https://009.xn--p1ai/smolensk/product/bak-set_forte_kapsuly_n20"
     }
@@ -207,8 +207,8 @@
     {
       "id": "ursosan",
       "name": "Урсосан ~180 капс. 250 мг",
-      "ruRub": 2879,
-      "ruNote": "Апрель клуб: 1516+787+3×192",
+      "ruRub": 2881,
+      "ruNote": "Мегаптека 100+50+3×10",
       "byn": 209.16,
       "byNote": "tabletka.by 4×№50 от 52,29",
       "ruUrl": "https://009.xn--p1ai/smolensk/kupit-ursosan",
@@ -229,8 +229,8 @@
       "name": "Магний хелат (~400 мг элем./день, 2 мес.)",
       "ruRub": 1077,
       "ruNote": "Мегаптека GLS Max №120×2 от 538.4",
-      "byn": 64.7,
-      "byNote": "GLS Max №120×2, tabletka.by от 32,35",
+      "byn": 66.06,
+      "byNote": "GLS Max №120×2, tabletka.by от 33,03",
       "ruUrl": "https://megapteka.ru/smolensk/catalog/vitaminy-i-mikroelementy-49/magnij-helat-gls-4789514",
       "byUrl": "https://tabletka.by/result/?ls=119811"
     },
@@ -248,8 +248,8 @@
   "highlights": {
     "likomastRuPack": 893.9,
     "baktistatinRu": 1042,
-    "aprilUrsosan": 2879,
-    "megaUrsosan": 2902,
+    "aprilUrsosan": null,
+    "megaUrsosan": 2881,
     "glsMaxRuPack": 538.4,
     "evalar60Ru": 935,
     "aprilProbio": 887,
@@ -257,7 +257,7 @@
     "likomastBy": 35,
     "baktistatinBy": 67.02,
     "ursosan50By": 52.29,
-    "glsMaxBy": 32.35,
+    "glsMaxBy": 33.03,
     "bronhomunal30Ru": 1792,
     "bronhomunal10By": 25
   }
