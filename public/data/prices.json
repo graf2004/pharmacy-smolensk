@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T17:52:17.804Z",
+  "updatedAt": "2026-12-09T20:13:54.179Z",
   "fx": {
     "scale": 100,
     "rate": 3.6095,
@@ -85,7 +85,7 @@
       "ls": 107990
     },
     "baksetBy": {
-      "pack": 28.1,
+      "pack": 20,
       "source": "tabletka.by",
       "url": "https://tabletka.by/result/?ls=105672",
       "ls": 105672
@@ -140,7 +140,7 @@
     },
     "aprilUrs50": {
       "pack": 787,
-      "regular": 939,
+      "regular": 938,
       "source": "009.рф/Апрель",
       "url": "https://009.xn--p1ai/smolensk/product/ursosan_kapsuly_250_mg_n50"
     },
@@ -199,8 +199,8 @@
       "name": "Бак-Сет Форте 60 (3×№20)",
       "ruRub": 1860,
       "ruNote": "Мегаптека от 620×3",
-      "byn": 84.3,
-      "byNote": "tabletka.by от 28,1×3",
+      "byn": 60,
+      "byNote": "tabletka.by от 20×3",
       "ruUrl": "https://megapteka.ru/smolensk/catalog/zabolevaniya-zhkt-52/bak-set-forte-kaps-45712",
       "byUrl": "https://tabletka.by/result/?ls=105672"
     },
