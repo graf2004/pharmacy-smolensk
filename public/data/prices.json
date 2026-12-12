@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T23:00:56.209Z",
+  "updatedAt": "2026-12-12T21:47:12.290Z",
   "fx": {
     "scale": 100,
     "rate": 3.6095,
@@ -31,16 +31,16 @@
       "title": "ПробиоЛог форте капсулы 30 шт., цены от 1006 ₽ в аптеках Смоленска, показания, побочные действия, аналоги | Мегаптека"
     },
     "baksetRu": {
-      "pack": 620,
+      "pack": 667,
       "source": "megapteka.ru",
       "url": "https://megapteka.ru/smolensk/catalog/zabolevaniya-zhkt-52/bak-set-forte-kaps-45712",
-      "title": "Бак-сет Форте капсулы 20 шт., цены от 620 ₽, купить в аптеках Смоленска, инструкция по применению, отзывы, побочные дейс"
+      "title": "Бак-сет Форте капсулы 20 шт., цены от 667 ₽, купить в аптеках Смоленска, инструкция по применению, отзывы, побочные дейс"
     },
     "ursosan100Ru": {
-      "pack": 1531,
+      "pack": 1510,
       "source": "megapteka.ru",
       "url": "https://megapteka.ru/smolensk/catalog/zabolevaniya-pecheni-i-56/ursosan-kaps-250mg-34643",
-      "title": "Урсосан капсулы 250 мг 100 шт., цены от 1531 ₽ в аптеках Смоленска, показания, побочные действия, отзывы | Мегаптека"
+      "title": "Урсосан капсулы 250 мг 100 шт., цены от 1510 ₽ в аптеках Смоленска, показания, побочные действия, отзывы | Мегаптека"
     },
     "ursosan50Ru": {
       "pack": 795,
@@ -49,10 +49,10 @@
       "title": "Урсосан капсулы 250 мг 50 шт., цены от 795 ₽, купить в аптеках Смоленска, инструкция по применению, отзывы, побочные эфф"
     },
     "ursosan10Ru": {
-      "pack": 185,
+      "pack": 192,
       "source": "megapteka.ru",
       "url": "https://megapteka.ru/smolensk/catalog/zabolevaniya-pecheni-i-56/ursosan-kaps-250mg-35546",
-      "title": "Урсосан капсулы 250 мг 10 шт. в аптеках Смоленска | Мегаптека"
+      "title": "Урсосан капсулы 250 мг 10 шт., цены от 192 ₽ в аптеках Смоленска, показания, побочные действия, отзывы | Мегаптека"
     },
     "glsMaxRu": {
       "pack": 538.4,
@@ -97,7 +97,7 @@
       "ls": 30749
     },
     "ursaklinBy": {
-      "pack": 23.67,
+      "pack": 12.72,
       "source": "tabletka.by",
       "url": "https://tabletka.by/result/?ls=18217",
       "ls": 18217
@@ -140,12 +140,12 @@
     },
     "aprilUrs50": {
       "pack": 787,
-      "regular": 938,
+      "regular": 936,
       "source": "009.рф/Апрель",
       "url": "https://009.xn--p1ai/smolensk/product/ursosan_kapsuly_250_mg_n50"
     },
     "aprilUrs10": {
-      "pack": null,
+      "pack": 192,
       "regular": null,
       "source": "009.рф/Апрель",
       "url": "https://009.xn--p1ai/smolensk/product/ursosan_kapsuly_250_mg_n10"
@@ -197,8 +197,8 @@
     {
       "id": "bakset",
       "name": "Бак-Сет Форте 60 (3×№20)",
-      "ruRub": 1860,
-      "ruNote": "Мегаптека от 620×3",
+      "ruRub": 2001,
+      "ruNote": "Мегаптека от 667×3",
       "byn": 60,
       "byNote": "tabletka.by от 20×3",
       "ruUrl": "https://megapteka.ru/smolensk/catalog/zabolevaniya-zhkt-52/bak-set-forte-kaps-45712",
@@ -207,8 +207,8 @@
     {
       "id": "ursosan",
       "name": "Урсосан ~180 капс. 250 мг",
-      "ruRub": 2881,
-      "ruNote": "Мегаптека 100+50+3×10",
+      "ruRub": 2858,
+      "ruNote": "Апрель клуб: 1495+787+3×192",
       "byn": 209.16,
       "byNote": "tabletka.by 4×№50 от 52,29",
       "ruUrl": "https://009.xn--p1ai/smolensk/kupit-ursosan",
@@ -219,8 +219,8 @@
       "name": "Урсосан аналог (дешёвый УДХК)",
       "ruRub": null,
       "ruNote": "—",
-      "byn": 71.01,
-      "byNote": "Урсаклин №60×3, tabletka.by от 23,67",
+      "byn": 38.16,
+      "byNote": "Урсаклин №60×3, tabletka.by от 12,72",
       "ruUrl": null,
       "byUrl": "https://tabletka.by/result/?ls=18217"
     },
@@ -248,7 +248,7 @@
   "highlights": {
     "likomastRuPack": 893.9,
     "baktistatinRu": 1042,
-    "aprilUrsosan": null,
+    "aprilUrsosan": 2858,
     "megaUrsosan": 2881,
     "glsMaxRuPack": 538.4,
     "evalar60Ru": 935,
