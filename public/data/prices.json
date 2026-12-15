@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T21:04:16.954Z",
+  "updatedAt": "2026-12-15T00:57:42.004Z",
   "fx": {
     "scale": 100,
     "rate": 3.6095,
@@ -31,10 +31,10 @@
       "title": "ПробиоЛог форте капсулы 30 шт., цены от 1006 ₽ в аптеках Смоленска, показания, побочные действия, аналоги | Мегаптека"
     },
     "baksetRu": {
-      "pack": 667,
+      "pack": 731,
       "source": "megapteka.ru",
       "url": "https://megapteka.ru/smolensk/catalog/zabolevaniya-zhkt-52/bak-set-forte-kaps-45712",
-      "title": "Бак-сет Форте капсулы 20 шт., цены от 667 ₽, купить в аптеках Смоленска, инструкция по применению, отзывы, побочные дейс"
+      "title": "Бак-сет Форте капсулы 20 шт., цены от 731 ₽, купить в аптеках Смоленска, инструкция по применению, отзывы, побочные дейс"
     },
     "ursosan100Ru": {
       "pack": 1510,
@@ -103,7 +103,7 @@
       "ls": 18217
     },
     "glsMaxBy": {
-      "pack": 32.35,
+      "pack": 33.03,
       "source": "tabletka.by",
       "url": "https://tabletka.by/result/?ls=119811",
       "ls": 119811
@@ -140,7 +140,7 @@
     },
     "aprilUrs50": {
       "pack": 787,
-      "regular": 936,
+      "regular": 939,
       "source": "009.рф/Апрель",
       "url": "https://009.xn--p1ai/smolensk/product/ursosan_kapsuly_250_mg_n50"
     },
@@ -157,8 +157,8 @@
       "url": "https://009.xn--p1ai/smolensk/product/probiolog_forte_kapsuly_227_mg_n30"
     },
     "aprilBakset": {
-      "pack": 695,
-      "regular": 1029,
+      "pack": 734,
+      "regular": 1026,
       "source": "009.рф/Апрель",
       "url": "https://009.xn--p1ai/smolensk/product/bak-set_forte_kapsuly_n20"
     }
@@ -197,8 +197,8 @@
     {
       "id": "bakset",
       "name": "Бак-Сет Форте 60 (3×№20)",
-      "ruRub": 2001,
-      "ruNote": "Мегаптека от 667×3",
+      "ruRub": 2193,
+      "ruNote": "Мегаптека от 731×3",
       "byn": 60,
       "byNote": "tabletka.by от 20×3",
       "ruUrl": "https://megapteka.ru/smolensk/catalog/zabolevaniya-zhkt-52/bak-set-forte-kaps-45712",
@@ -229,8 +229,8 @@
       "name": "Магний хелат (~400 мг элем./день, 2 мес.)",
       "ruRub": 1077,
       "ruNote": "Мегаптека GLS Max №120×2 от 538.4",
-      "byn": 64.7,
-      "byNote": "GLS Max №120×2, tabletka.by от 32,35",
+      "byn": 66.06,
+      "byNote": "GLS Max №120×2, tabletka.by от 33,03",
       "ruUrl": "https://megapteka.ru/smolensk/catalog/vitaminy-i-mikroelementy-49/magnij-helat-gls-4789514",
       "byUrl": "https://tabletka.by/result/?ls=119811"
     },
@@ -253,11 +253,11 @@
     "glsMaxRuPack": 538.4,
     "evalar60Ru": 935,
     "aprilProbio": 887,
-    "aprilBakset": 695,
+    "aprilBakset": 734,
     "likomastBy": 38.76,
     "baktistatinBy": 67.02,
     "ursosan50By": 52.29,
-    "glsMaxBy": 32.35,
+    "glsMaxBy": 33.03,
     "bronhomunal30Ru": 1792,
     "bronhomunal10By": 24.12
   }
