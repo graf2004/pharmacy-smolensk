@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T00:57:42.004Z",
+  "updatedAt": "2026-12-16T02:01:41.728Z",
   "fx": {
     "scale": 100,
     "rate": 3.6095,
@@ -31,10 +31,10 @@
       "title": "ПробиоЛог форте капсулы 30 шт., цены от 1006 ₽ в аптеках Смоленска, показания, побочные действия, аналоги | Мегаптека"
     },
     "baksetRu": {
-      "pack": 731,
+      "pack": 667,
       "source": "megapteka.ru",
       "url": "https://megapteka.ru/smolensk/catalog/zabolevaniya-zhkt-52/bak-set-forte-kaps-45712",
-      "title": "Бак-сет Форте капсулы 20 шт., цены от 731 ₽, купить в аптеках Смоленска, инструкция по применению, отзывы, побочные дейс"
+      "title": "Бак-сет Форте капсулы 20 шт., цены от 667 ₽, купить в аптеках Смоленска, инструкция по применению, отзывы, побочные дейс"
     },
     "ursosan100Ru": {
       "pack": 1510,
@@ -67,7 +67,7 @@
       "title": "Магний Хелат Эвалар таблетки 60 шт., цены от 935 ₽, купить в аптеках Смоленска, состав, аналоги, побочные действия | Мег"
     },
     "likomastBy": {
-      "pack": 38.76,
+      "pack": 22.98,
       "source": "tabletka.by",
       "url": "https://tabletka.by/result/?ls=104159",
       "ls": 104159
@@ -85,7 +85,7 @@
       "ls": 107990
     },
     "baksetBy": {
-      "pack": 20,
+      "pack": 13.06,
       "source": "tabletka.by",
       "url": "https://tabletka.by/result/?ls=105672",
       "ls": 105672
@@ -157,7 +157,7 @@
       "url": "https://009.xn--p1ai/smolensk/product/probiolog_forte_kapsuly_227_mg_n30"
     },
     "aprilBakset": {
-      "pack": 734,
+      "pack": 717,
       "regular": 1026,
       "source": "009.рф/Апрель",
       "url": "https://009.xn--p1ai/smolensk/product/bak-set_forte_kapsuly_n20"
@@ -169,8 +169,8 @@
       "name": "Ликомаст 60 капс. (2×№30)",
       "ruRub": 1788,
       "ruNote": "Мегаптека от 893.9×2",
-      "byn": 77.52,
-      "byNote": "tabletka.by от 38,76×2",
+      "byn": 45.96,
+      "byNote": "tabletka.by от 22,98×2",
       "ruUrl": "https://megapteka.ru/smolensk/catalog/akusherstvo-ginekologiya-43/likomast-kaps-n-43543",
       "byUrl": "https://tabletka.by/result/?ls=104159"
     },
@@ -197,10 +197,10 @@
     {
       "id": "bakset",
       "name": "Бак-Сет Форте 60 (3×№20)",
-      "ruRub": 2193,
-      "ruNote": "Мегаптека от 731×3",
-      "byn": 60,
-      "byNote": "tabletka.by от 20×3",
+      "ruRub": 2001,
+      "ruNote": "Мегаптека от 667×3",
+      "byn": 39.18,
+      "byNote": "tabletka.by от 13,06×3",
       "ruUrl": "https://megapteka.ru/smolensk/catalog/zabolevaniya-zhkt-52/bak-set-forte-kaps-45712",
       "byUrl": "https://tabletka.by/result/?ls=105672"
     },
@@ -253,8 +253,8 @@
     "glsMaxRuPack": 538.4,
     "evalar60Ru": 935,
     "aprilProbio": 887,
-    "aprilBakset": 734,
-    "likomastBy": 38.76,
+    "aprilBakset": 717,
+    "likomastBy": 22.98,
     "baktistatinBy": 67.02,
     "ursosan50By": 52.29,
     "glsMaxBy": 33.03,
