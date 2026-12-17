@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T16:51:30.762Z",
+  "updatedAt": "2026-12-17T12:37:43.819Z",
   "fx": {
     "scale": 100,
     "rate": 3.6095,
@@ -19,22 +19,22 @@
       "title": "Ликомаст капсулы 30 шт., цены от 893.9 ₽ в аптеках Смоленска, показания, побочные действия, отзывы | Мегаптека"
     },
     "baktistatinRu": {
-      "pack": 1042,
+      "pack": 1044,
       "source": "megapteka.ru",
       "url": "https://megapteka.ru/smolensk/catalog/zabolevaniya-zhkt-52/baktistatin-kaps-0-5g-39331",
-      "title": "Бактистатин капсулы 500 мг 60 шт., цены от 1042 ₽, купить в аптеках Смоленска, состав, отзывы, побочные действия | Мегап"
+      "title": "Бактистатин капсулы 500 мг 60 шт., цены от 1044 ₽, купить в аптеках Смоленска, состав, отзывы, побочные действия | Мегап"
     },
     "probiologRu": {
-      "pack": 1006,
+      "pack": 1010,
       "source": "megapteka.ru",
       "url": "https://megapteka.ru/smolensk/catalog/zabolevaniya-zhkt-52/probiolog-forte-kaps-57090",
-      "title": "ПробиоЛог форте капсулы 30 шт., цены от 1006 ₽ в аптеках Смоленска, показания, побочные действия, аналоги | Мегаптека"
+      "title": "ПробиоЛог форте капсулы 30 шт., цены от 1010 ₽ в аптеках Смоленска, показания, побочные действия, аналоги | Мегаптека"
     },
     "baksetRu": {
-      "pack": 667,
+      "pack": 733,
       "source": "megapteka.ru",
       "url": "https://megapteka.ru/smolensk/catalog/zabolevaniya-zhkt-52/bak-set-forte-kaps-45712",
-      "title": "Бак-сет Форте капсулы 20 шт., цены от 667 ₽, купить в аптеках Смоленска, инструкция по применению, отзывы, побочные дейс"
+      "title": "Бак-сет Форте капсулы 20 шт., цены от 733 ₽, купить в аптеках Смоленска, инструкция по применению, отзывы, побочные дейс"
     },
     "ursosan100Ru": {
       "pack": 1510,
@@ -109,10 +109,10 @@
       "ls": 119811
     },
     "bronhomunal30Ru": {
-      "pack": 1944,
+      "pack": 1949,
       "source": "megapteka.ru",
       "url": "https://megapteka.ru/smolensk/catalog/immunomodulyatory-60/bronho-munal-kaps-7mg-33337",
-      "title": "Бронхо-мунал капсулы 7 мг 30 шт., цены от 1944 ₽, купить в аптеках Смоленска, инструкция по применению, отзывы, побочные"
+      "title": "Бронхо-мунал капсулы 7 мг 30 шт., цены от 1949 ₽, купить в аптеках Смоленска, инструкция по применению, отзывы, побочные"
     },
     "bronhomunal10Ru": {
       "pack": 647,
@@ -121,7 +121,7 @@
       "title": "Бронхо-мунал капсулы 7 мг 10 шт., цены от 647 ₽ в аптеках Смоленска, показания, побочные действия, аналоги | Мегаптека"
     },
     "bronhomunal10By": {
-      "pack": 24.75,
+      "pack": 24.7,
       "source": "tabletka.by",
       "url": "https://tabletka.by/result/?ls=1974",
       "ls": 1974
@@ -177,8 +177,8 @@
     {
       "id": "baktistatin",
       "name": "Бактистатин №60",
-      "ruRub": 1042,
-      "ruNote": "Мегаптека Смоленск от 1042",
+      "ruRub": 1044,
+      "ruNote": "Мегаптека Смоленск от 1044",
       "byn": 67.02,
       "byNote": "tabletka.by от 67,02",
       "ruUrl": "https://megapteka.ru/smolensk/catalog/zabolevaniya-zhkt-52/baktistatin-kaps-0-5g-39331",
@@ -197,8 +197,8 @@
     {
       "id": "bakset",
       "name": "Бак-Сет Форте 60 (3×№20)",
-      "ruRub": 2001,
-      "ruNote": "Мегаптека от 667×3",
+      "ruRub": 2199,
+      "ruNote": "Мегаптека от 733×3",
       "byn": 39.18,
       "byNote": "tabletka.by от 13,06×3",
       "ruUrl": "https://megapteka.ru/smolensk/catalog/zabolevaniya-zhkt-52/bak-set-forte-kaps-45712",
@@ -239,15 +239,15 @@
       "name": "Бронхо-мунал 7 мг №30",
       "ruRub": 1792,
       "ruNote": "009.рф/Апрель от 1792",
-      "byn": 74.25,
-      "byNote": "tabletka.by 3×№10 от 24,75 (№30 нет)",
+      "byn": 74.1,
+      "byNote": "tabletka.by 3×№10 от 24,7 (№30 нет)",
       "ruUrl": "https://009.xn--p1ai/smolensk/product/bronho-munal_kapsuly_7_mg_n30",
       "byUrl": "https://tabletka.by/result/?ls=1974"
     }
   ],
   "highlights": {
     "likomastRuPack": 893.9,
-    "baktistatinRu": 1042,
+    "baktistatinRu": 1044,
     "aprilUrsosan": null,
     "megaUrsosan": 2860,
     "glsMaxRuPack": 538.4,
@@ -259,6 +259,6 @@
     "ursosan50By": 52.29,
     "glsMaxBy": 33.03,
     "bronhomunal30Ru": 1792,
-    "bronhomunal10By": 24.75
+    "bronhomunal10By": 24.7
   }
 }
