@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:13:08.880Z",
+  "updatedAt": "2026-12-19T11:39:57.960Z",
   "fx": {
     "scale": 100,
     "rate": 3.6095,
@@ -49,7 +49,7 @@
       "title": "Урсосан капсулы 250 мг 50 шт., цены от 795 ₽, купить в аптеках Смоленска, инструкция по применению, отзывы, побочные эфф"
     },
     "ursosan10Ru": {
-      "pack": 185,
+      "pack": 195.9,
       "source": "megapteka.ru",
       "url": "https://megapteka.ru/smolensk/catalog/zabolevaniya-pecheni-i-56/ursosan-kaps-250mg-35546",
       "title": "Урсосан капсулы 250 мг 10 шт. в аптеках Смоленска | Мегаптека"
@@ -207,7 +207,7 @@
     {
       "id": "ursosan",
       "name": "Урсосан ~180 капс. 250 мг",
-      "ruRub": 2860,
+      "ruRub": 2893,
       "ruNote": "Мегаптека 100+50+3×10",
       "byn": 209.16,
       "byNote": "tabletka.by 4×№50 от 52,29",
@@ -249,7 +249,7 @@
     "likomastRuPack": 893.9,
     "baktistatinRu": 1042,
     "aprilUrsosan": null,
-    "megaUrsosan": 2860,
+    "megaUrsosan": 2893,
     "glsMaxRuPack": 538.4,
     "evalar60Ru": 935,
     "aprilProbio": 887,
