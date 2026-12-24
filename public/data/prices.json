@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:19:54.620Z",
+  "updatedAt": "2026-12-24T13:29:07.564Z",
   "fx": {
     "scale": 100,
     "rate": 3.6095,
@@ -31,10 +31,10 @@
       "title": "ПробиоЛог форте капсулы 30 шт., цены от 1006 ₽ в аптеках Смоленска, показания, побочные действия, аналоги | Мегаптека"
     },
     "baksetRu": {
-      "pack": 667,
+      "pack": 732,
       "source": "megapteka.ru",
       "url": "https://megapteka.ru/smolensk/catalog/zabolevaniya-zhkt-52/bak-set-forte-kaps-45712",
-      "title": "Бак-сет Форте капсулы 20 шт., цены от 667 ₽, купить в аптеках Смоленска, инструкция по применению, отзывы, побочные дейс"
+      "title": "Бак-сет Форте капсулы 20 шт., цены от 732 ₽, купить в аптеках Смоленска, инструкция по применению, отзывы, побочные дейс"
     },
     "ursosan100Ru": {
       "pack": 1510,
@@ -49,7 +49,7 @@
       "title": "Урсосан капсулы 250 мг 50 шт., цены от 795 ₽, купить в аптеках Смоленска, инструкция по применению, отзывы, побочные эфф"
     },
     "ursosan10Ru": {
-      "pack": 133,
+      "pack": 195.9,
       "source": "megapteka.ru",
       "url": "https://megapteka.ru/smolensk/catalog/zabolevaniya-pecheni-i-56/ursosan-kaps-250mg-35546",
       "title": "Урсосан капсулы 250 мг 10 шт. в аптеках Смоленска | Мегаптека"
@@ -85,7 +85,7 @@
       "ls": 107990
     },
     "baksetBy": {
-      "pack": 13.06,
+      "pack": 28.1,
       "source": "tabletka.by",
       "url": "https://tabletka.by/result/?ls=105672",
       "ls": 105672
@@ -128,7 +128,7 @@
     },
     "aprilBronho30": {
       "pack": 1801,
-      "regular": 2187,
+      "regular": 2194,
       "source": "009.рф/Апрель",
       "url": "https://009.xn--p1ai/smolensk/product/bronho-munal_kapsuly_7_mg_n30"
     },
@@ -140,23 +140,25 @@
     },
     "aprilUrs50": {
       "pack": 787,
-      "regular": 939,
+      "regular": 936,
       "source": "009.рф/Апрель",
       "url": "https://009.xn--p1ai/smolensk/product/ursosan_kapsuly_250_mg_n50"
     },
     "aprilUrs10": {
       "pack": null,
-      "error": "429 https://009.xn--p1ai/smolensk/product/ursosan_kapsuly_250_mg_n10",
-      "source": "error"
+      "regular": null,
+      "source": "009.рф/Апрель",
+      "url": "https://009.xn--p1ai/smolensk/product/ursosan_kapsuly_250_mg_n10"
     },
     "aprilProbio": {
-      "pack": null,
-      "error": "429 https://009.xn--p1ai/smolensk/product/probiolog_forte_kapsuly_227_mg_n30",
-      "source": "error"
+      "pack": 887,
+      "regular": 1434,
+      "source": "009.рф/Апрель",
+      "url": "https://009.xn--p1ai/smolensk/product/probiolog_forte_kapsuly_227_mg_n30"
     },
     "aprilBakset": {
       "pack": 717,
-      "regular": 1030,
+      "regular": 1027,
       "source": "009.рф/Апрель",
       "url": "https://009.xn--p1ai/smolensk/product/bak-set_forte_kapsuly_n20"
     }
@@ -185,27 +187,27 @@
     {
       "id": "probiolog",
       "name": "Пробиолог Форте 60 (2×№30)",
-      "ruRub": 2012,
-      "ruNote": "Мегаптека от 1006×2",
+      "ruRub": 1774,
+      "ruNote": "Апрель клуб 887×2",
       "byn": 67.48,
       "byNote": "tabletka.by от 33,74×2",
-      "ruUrl": "https://megapteka.ru/smolensk/catalog/zabolevaniya-zhkt-52/probiolog-forte-kaps-57090",
+      "ruUrl": "https://009.xn--p1ai/smolensk/product/probiolog_forte_kapsuly_227_mg_n30",
       "byUrl": "https://tabletka.by/result/?ls=107990"
     },
     {
       "id": "bakset",
       "name": "Бак-Сет Форте 60 (3×№20)",
-      "ruRub": 2001,
-      "ruNote": "Мегаптека от 667×3",
-      "byn": 39.18,
-      "byNote": "tabletka.by от 13,06×3",
+      "ruRub": 2196,
+      "ruNote": "Мегаптека от 732×3",
+      "byn": 84.3,
+      "byNote": "tabletka.by от 28,1×3",
       "ruUrl": "https://megapteka.ru/smolensk/catalog/zabolevaniya-zhkt-52/bak-set-forte-kaps-45712",
       "byUrl": "https://tabletka.by/result/?ls=105672"
     },
     {
       "id": "ursosan",
       "name": "Урсосан ~180 капс. 250 мг",
-      "ruRub": 2704,
+      "ruRub": 2893,
       "ruNote": "Мегаптека 100+50+3×10",
       "byn": 209.16,
       "byNote": "tabletka.by 4×№50 от 52,29",
@@ -247,10 +249,10 @@
     "likomastRuPack": 893.9,
     "baktistatinRu": 1042,
     "aprilUrsosan": null,
-    "megaUrsosan": 2704,
+    "megaUrsosan": 2893,
     "glsMaxRuPack": 538.4,
     "evalar60Ru": 935,
-    "aprilProbio": null,
+    "aprilProbio": 887,
     "aprilBakset": 717,
     "likomastBy": 22.98,
     "baktistatinBy": 67.02,
