@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:29:07.564Z",
+  "updatedAt": "2026-12-25T13:18:30.180Z",
   "fx": {
     "scale": 100,
     "rate": 3.6095,
@@ -49,7 +49,7 @@
       "title": "Урсосан капсулы 250 мг 50 шт., цены от 795 ₽, купить в аптеках Смоленска, инструкция по применению, отзывы, побочные эфф"
     },
     "ursosan10Ru": {
-      "pack": 195.9,
+      "pack": 190,
       "source": "megapteka.ru",
       "url": "https://megapteka.ru/smolensk/catalog/zabolevaniya-pecheni-i-56/ursosan-kaps-250mg-35546",
       "title": "Урсосан капсулы 250 мг 10 шт. в аптеках Смоленска | Мегаптека"
@@ -109,10 +109,10 @@
       "ls": 119811
     },
     "bronhomunal30Ru": {
-      "pack": 1947,
+      "pack": 1971,
       "source": "megapteka.ru",
       "url": "https://megapteka.ru/smolensk/catalog/immunomodulyatory-60/bronho-munal-kaps-7mg-33337",
-      "title": "Бронхо-мунал капсулы 7 мг 30 шт., цены от 1947 ₽, купить в аптеках Смоленска, инструкция по применению, отзывы, побочные"
+      "title": "Бронхо-мунал капсулы 7 мг 30 шт., цены от 1971 ₽, купить в аптеках Смоленска, инструкция по применению, отзывы, побочные"
     },
     "bronhomunal10Ru": {
       "pack": 647,
@@ -121,26 +121,26 @@
       "title": "Бронхо-мунал капсулы 7 мг 10 шт., цены от 647 ₽ в аптеках Смоленска, показания, побочные действия, аналоги | Мегаптека"
     },
     "bronhomunal10By": {
-      "pack": 23.97,
+      "pack": 23.8,
       "source": "tabletka.by",
       "url": "https://tabletka.by/result/?ls=1974",
       "ls": 1974
     },
     "aprilBronho30": {
       "pack": 1801,
-      "regular": 2194,
+      "regular": 2189,
       "source": "009.рф/Апрель",
       "url": "https://009.xn--p1ai/smolensk/product/bronho-munal_kapsuly_7_mg_n30"
     },
     "aprilUrs100": {
       "pack": 1495,
-      "regular": 1816,
+      "regular": 1808,
       "source": "009.рф/Апрель",
       "url": "https://009.xn--p1ai/smolensk/product/ursosan_kapsuly_250_mg_n100"
     },
     "aprilUrs50": {
       "pack": 787,
-      "regular": 936,
+      "regular": 935,
       "source": "009.рф/Апрель",
       "url": "https://009.xn--p1ai/smolensk/product/ursosan_kapsuly_250_mg_n50"
     },
@@ -157,10 +157,9 @@
       "url": "https://009.xn--p1ai/smolensk/product/probiolog_forte_kapsuly_227_mg_n30"
     },
     "aprilBakset": {
-      "pack": 717,
-      "regular": 1027,
-      "source": "009.рф/Апрель",
-      "url": "https://009.xn--p1ai/smolensk/product/bak-set_forte_kapsuly_n20"
+      "pack": null,
+      "error": "429 https://009.xn--p1ai/smolensk/product/bak-set_forte_kapsuly_n20",
+      "source": "error"
     }
   },
   "compare": [
@@ -207,7 +206,7 @@
     {
       "id": "ursosan",
       "name": "Урсосан ~180 капс. 250 мг",
-      "ruRub": 2893,
+      "ruRub": 2875,
       "ruNote": "Мегаптека 100+50+3×10",
       "byn": 209.16,
       "byNote": "tabletka.by 4×№50 от 52,29",
@@ -239,8 +238,8 @@
       "name": "Бронхо-мунал 7 мг №30",
       "ruRub": 1801,
       "ruNote": "009.рф/Апрель от 1801",
-      "byn": 71.91,
-      "byNote": "tabletka.by 3×№10 от 23,97 (№30 нет)",
+      "byn": 71.4,
+      "byNote": "tabletka.by 3×№10 от 23,8 (№30 нет)",
       "ruUrl": "https://009.xn--p1ai/smolensk/product/bronho-munal_kapsuly_7_mg_n30",
       "byUrl": "https://tabletka.by/result/?ls=1974"
     }
@@ -249,16 +248,16 @@
     "likomastRuPack": 893.9,
     "baktistatinRu": 1042,
     "aprilUrsosan": null,
-    "megaUrsosan": 2893,
+    "megaUrsosan": 2875,
     "glsMaxRuPack": 538.4,
     "evalar60Ru": 935,
     "aprilProbio": 887,
-    "aprilBakset": 717,
+    "aprilBakset": null,
     "likomastBy": 22.98,
     "baktistatinBy": 67.02,
     "ursosan50By": 52.29,
     "glsMaxBy": 33.03,
     "bronhomunal30Ru": 1801,
-    "bronhomunal10By": 23.97
+    "bronhomunal10By": 23.8
   }
 }
