@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T13:18:30.180Z",
+  "updatedAt": "2026-12-26T12:38:45.318Z",
   "fx": {
     "scale": 100,
     "rate": 3.6095,
@@ -146,15 +146,13 @@
     },
     "aprilUrs10": {
       "pack": null,
-      "regular": null,
-      "source": "009.рф/Апрель",
-      "url": "https://009.xn--p1ai/smolensk/product/ursosan_kapsuly_250_mg_n10"
+      "error": "429 https://009.xn--p1ai/smolensk/product/ursosan_kapsuly_250_mg_n10",
+      "source": "error"
     },
     "aprilProbio": {
-      "pack": 887,
-      "regular": 1434,
-      "source": "009.рф/Апрель",
-      "url": "https://009.xn--p1ai/smolensk/product/probiolog_forte_kapsuly_227_mg_n30"
+      "pack": null,
+      "error": "429 https://009.xn--p1ai/smolensk/product/probiolog_forte_kapsuly_227_mg_n30",
+      "source": "error"
     },
     "aprilBakset": {
       "pack": null,
@@ -186,11 +184,11 @@
     {
       "id": "probiolog",
       "name": "Пробиолог Форте 60 (2×№30)",
-      "ruRub": 1774,
-      "ruNote": "Апрель клуб 887×2",
+      "ruRub": 2012,
+      "ruNote": "Мегаптека от 1006×2",
       "byn": 67.48,
       "byNote": "tabletka.by от 33,74×2",
-      "ruUrl": "https://009.xn--p1ai/smolensk/product/probiolog_forte_kapsuly_227_mg_n30",
+      "ruUrl": "https://megapteka.ru/smolensk/catalog/zabolevaniya-zhkt-52/probiolog-forte-kaps-57090",
       "byUrl": "https://tabletka.by/result/?ls=107990"
     },
     {
@@ -251,7 +249,7 @@
     "megaUrsosan": 2875,
     "glsMaxRuPack": 538.4,
     "evalar60Ru": 935,
-    "aprilProbio": 887,
+    "aprilProbio": null,
     "aprilBakset": null,
     "likomastBy": 22.98,
     "baktistatinBy": 67.02,
