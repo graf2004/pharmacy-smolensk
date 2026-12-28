@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T12:51:11.899Z",
+  "updatedAt": "2026-12-28T15:52:43.792Z",
   "fx": {
     "scale": 100,
     "rate": 3.6095,
@@ -85,7 +85,7 @@
       "ls": 107990
     },
     "baksetBy": {
-      "pack": 28.1,
+      "pack": 20,
       "source": "tabletka.by",
       "url": "https://tabletka.by/result/?ls=105672",
       "ls": 105672
@@ -103,7 +103,7 @@
       "ls": 18217
     },
     "glsMaxBy": {
-      "pack": 32.35,
+      "pack": 33.03,
       "source": "tabletka.by",
       "url": "https://tabletka.by/result/?ls=119811",
       "ls": 119811
@@ -127,19 +127,22 @@
       "ls": 1974
     },
     "aprilBronho30": {
-      "pack": null,
-      "error": "429 https://009.xn--p1ai/smolensk/product/bronho-munal_kapsuly_7_mg_n30",
-      "source": "error"
+      "pack": 1801,
+      "regular": 2245,
+      "source": "009.рф/Апрель",
+      "url": "https://009.xn--p1ai/smolensk/product/bronho-munal_kapsuly_7_mg_n30"
     },
     "aprilUrs100": {
-      "pack": null,
-      "error": "429 https://009.xn--p1ai/smolensk/product/ursosan_kapsuly_250_mg_n100",
-      "source": "error"
+      "pack": 1495,
+      "regular": 1808,
+      "source": "009.рф/Апрель",
+      "url": "https://009.xn--p1ai/smolensk/product/ursosan_kapsuly_250_mg_n100"
     },
     "aprilUrs50": {
-      "pack": null,
-      "error": "429 https://009.xn--p1ai/smolensk/product/ursosan_kapsuly_250_mg_n50",
-      "source": "error"
+      "pack": 787,
+      "regular": 935,
+      "source": "009.рф/Апрель",
+      "url": "https://009.xn--p1ai/smolensk/product/ursosan_kapsuly_250_mg_n50"
     },
     "aprilUrs10": {
       "pack": null,
@@ -196,8 +199,8 @@
       "name": "Бак-Сет Форте 60 (3×№20)",
       "ruRub": 2196,
       "ruNote": "Мегаптека от 732×3",
-      "byn": 84.3,
-      "byNote": "tabletka.by от 28,1×3",
+      "byn": 60,
+      "byNote": "tabletka.by от 20×3",
       "ruUrl": "https://megapteka.ru/smolensk/catalog/zabolevaniya-zhkt-52/bak-set-forte-kaps-45712",
       "byUrl": "https://tabletka.by/result/?ls=105672"
     },
@@ -226,19 +229,19 @@
       "name": "Магний хелат (~400 мг элем./день, 2 мес.)",
       "ruRub": 1077,
       "ruNote": "Мегаптека GLS Max №120×2 от 538.4",
-      "byn": 64.7,
-      "byNote": "GLS Max №120×2, tabletka.by от 32,35",
+      "byn": 66.06,
+      "byNote": "GLS Max №120×2, tabletka.by от 33,03",
       "ruUrl": "https://megapteka.ru/smolensk/catalog/vitaminy-i-mikroelementy-49/magnij-helat-gls-4789514",
       "byUrl": "https://tabletka.by/result/?ls=119811"
     },
     {
       "id": "bronhomunal",
       "name": "Бронхо-мунал 7 мг №30",
-      "ruRub": 1971,
-      "ruNote": "Мегаптека от 1971",
+      "ruRub": 1801,
+      "ruNote": "009.рф/Апрель от 1801",
       "byn": 71.4,
       "byNote": "tabletka.by 3×№10 от 23,8 (№30 нет)",
-      "ruUrl": "https://megapteka.ru/smolensk/catalog/immunomodulyatory-60/bronho-munal-kaps-7mg-33337",
+      "ruUrl": "https://009.xn--p1ai/smolensk/product/bronho-munal_kapsuly_7_mg_n30",
       "byUrl": "https://tabletka.by/result/?ls=1974"
     }
   ],
@@ -254,8 +257,8 @@
     "likomastBy": 22.98,
     "baktistatinBy": 67.02,
     "ursosan50By": 52.29,
-    "glsMaxBy": 32.35,
-    "bronhomunal30Ru": 1971,
+    "glsMaxBy": 33.03,
+    "bronhomunal30Ru": 1801,
     "bronhomunal10By": 23.8
   }
 }
