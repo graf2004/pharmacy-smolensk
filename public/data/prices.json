@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T15:52:43.792Z",
+  "updatedAt": "2026-12-29T14:43:25.021Z",
   "fx": {
     "scale": 100,
     "rate": 3.6095,
@@ -49,7 +49,7 @@
       "title": "Урсосан капсулы 250 мг 50 шт., цены от 795 ₽, купить в аптеках Смоленска, инструкция по применению, отзывы, побочные эфф"
     },
     "ursosan10Ru": {
-      "pack": 190,
+      "pack": 133,
       "source": "megapteka.ru",
       "url": "https://megapteka.ru/smolensk/catalog/zabolevaniya-pecheni-i-56/ursosan-kaps-250mg-35546",
       "title": "Урсосан капсулы 250 мг 10 шт. в аптеках Смоленска | Мегаптека"
@@ -85,13 +85,13 @@
       "ls": 107990
     },
     "baksetBy": {
-      "pack": 20,
+      "pack": 25,
       "source": "tabletka.by",
       "url": "https://tabletka.by/result/?ls=105672",
       "ls": 105672
     },
     "ursosan50By": {
-      "pack": 52.29,
+      "pack": 52.33,
       "source": "tabletka.by",
       "url": "https://tabletka.by/result/?ls=30749",
       "ls": 30749
@@ -128,13 +128,13 @@
     },
     "aprilBronho30": {
       "pack": 1801,
-      "regular": 2245,
+      "regular": 2189,
       "source": "009.рф/Апрель",
       "url": "https://009.xn--p1ai/smolensk/product/bronho-munal_kapsuly_7_mg_n30"
     },
     "aprilUrs100": {
       "pack": 1495,
-      "regular": 1808,
+      "regular": 1801,
       "source": "009.рф/Апрель",
       "url": "https://009.xn--p1ai/smolensk/product/ursosan_kapsuly_250_mg_n100"
     },
@@ -158,7 +158,7 @@
     },
     "aprilBakset": {
       "pack": 717,
-      "regular": 1026,
+      "regular": 1027,
       "source": "009.рф/Апрель",
       "url": "https://009.xn--p1ai/smolensk/product/bak-set_forte_kapsuly_n20"
     }
@@ -199,18 +199,18 @@
       "name": "Бак-Сет Форте 60 (3×№20)",
       "ruRub": 2196,
       "ruNote": "Мегаптека от 732×3",
-      "byn": 60,
-      "byNote": "tabletka.by от 20×3",
+      "byn": 75,
+      "byNote": "tabletka.by от 25×3",
       "ruUrl": "https://megapteka.ru/smolensk/catalog/zabolevaniya-zhkt-52/bak-set-forte-kaps-45712",
       "byUrl": "https://tabletka.by/result/?ls=105672"
     },
     {
       "id": "ursosan",
       "name": "Урсосан ~180 капс. 250 мг",
-      "ruRub": 2875,
+      "ruRub": 2704,
       "ruNote": "Мегаптека 100+50+3×10",
-      "byn": 209.16,
-      "byNote": "tabletka.by 4×№50 от 52,29",
+      "byn": 209.32,
+      "byNote": "tabletka.by 4×№50 от 52,33",
       "ruUrl": "https://009.xn--p1ai/smolensk/kupit-ursosan",
       "byUrl": "https://tabletka.by/result/?ls=30749"
     },
@@ -249,14 +249,14 @@
     "likomastRuPack": 893.9,
     "baktistatinRu": 1042,
     "aprilUrsosan": null,
-    "megaUrsosan": 2875,
+    "megaUrsosan": 2704,
     "glsMaxRuPack": 538.4,
     "evalar60Ru": 935,
     "aprilProbio": 887,
     "aprilBakset": 717,
     "likomastBy": 22.98,
     "baktistatinBy": 67.02,
-    "ursosan50By": 52.29,
+    "ursosan50By": 52.33,
     "glsMaxBy": 33.03,
     "bronhomunal30Ru": 1801,
     "bronhomunal10By": 23.8
