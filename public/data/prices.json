@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T13:51:17.913Z",
+  "updatedAt": "2026-12-31T14:03:24.740Z",
   "fx": {
     "scale": 100,
     "rate": 3.6095,
@@ -31,10 +31,10 @@
       "title": "ПробиоЛог форте капсулы 30 шт., цены от 1006 ₽ в аптеках Смоленска, показания, побочные действия, аналоги | Мегаптека"
     },
     "baksetRu": {
-      "pack": 732,
+      "pack": 716,
       "source": "megapteka.ru",
       "url": "https://megapteka.ru/smolensk/catalog/zabolevaniya-zhkt-52/bak-set-forte-kaps-45712",
-      "title": "Бак-сет Форте капсулы 20 шт., цены от 732 ₽, купить в аптеках Смоленска, инструкция по применению, отзывы, побочные дейс"
+      "title": "Бак-сет Форте капсулы 20 шт., цены от 716 ₽, купить в аптеках Смоленска, инструкция по применению, отзывы, побочные дейс"
     },
     "ursosan100Ru": {
       "pack": 1510,
@@ -49,7 +49,7 @@
       "title": "Урсосан капсулы 250 мг 50 шт., цены от 795 ₽, купить в аптеках Смоленска, инструкция по применению, отзывы, побочные эфф"
     },
     "ursosan10Ru": {
-      "pack": 190,
+      "pack": 195.9,
       "source": "megapteka.ru",
       "url": "https://megapteka.ru/smolensk/catalog/zabolevaniya-pecheni-i-56/ursosan-kaps-250mg-35546",
       "title": "Урсосан капсулы 250 мг 10 шт. в аптеках Смоленска | Мегаптека"
@@ -97,7 +97,7 @@
       "ls": 30749
     },
     "ursaklinBy": {
-      "pack": 23.67,
+      "pack": 14.7,
       "source": "tabletka.by",
       "url": "https://tabletka.by/result/?ls=18217",
       "ls": 18217
@@ -115,10 +115,10 @@
       "title": "Бронхо-мунал капсулы 7 мг 30 шт., цены от 1971 ₽, купить в аптеках Смоленска, инструкция по применению, отзывы, побочные"
     },
     "bronhomunal10Ru": {
-      "pack": 647,
+      "pack": 665,
       "source": "megapteka.ru",
       "url": "https://megapteka.ru/smolensk/catalog/immunomodulyatory-60/bronho-munal-kaps-7mg-33371",
-      "title": "Бронхо-мунал капсулы 7 мг 10 шт., цены от 647 ₽ в аптеках Смоленска, показания, побочные действия, аналоги | Мегаптека"
+      "title": "Бронхо-мунал капсулы 7 мг 10 шт., цены от 665 ₽ в аптеках Смоленска, показания, побочные действия, аналоги | Мегаптека"
     },
     "bronhomunal10By": {
       "pack": 23.8,
@@ -146,7 +146,7 @@
     },
     "aprilUrs10": {
       "pack": 174,
-      "regular": 191,
+      "regular": 193,
       "source": "009.рф/Апрель",
       "url": "https://009.xn--p1ai/smolensk/product/ursosan_kapsuly_250_mg_n10"
     },
@@ -158,7 +158,7 @@
     },
     "aprilBakset": {
       "pack": 717,
-      "regular": 1030,
+      "regular": 1029,
       "source": "009.рф/Апрель",
       "url": "https://009.xn--p1ai/smolensk/product/bak-set_forte_kapsuly_n20"
     }
@@ -197,8 +197,8 @@
     {
       "id": "bakset",
       "name": "Бак-Сет Форте 60 (3×№20)",
-      "ruRub": 2196,
-      "ruNote": "Мегаптека от 732×3",
+      "ruRub": 2148,
+      "ruNote": "Мегаптека от 716×3",
       "byn": 84.3,
       "byNote": "tabletka.by от 28,1×3",
       "ruUrl": "https://megapteka.ru/smolensk/catalog/zabolevaniya-zhkt-52/bak-set-forte-kaps-45712",
@@ -219,8 +219,8 @@
       "name": "Урсосан аналог (дешёвый УДХК)",
       "ruRub": null,
       "ruNote": "—",
-      "byn": 71.01,
-      "byNote": "Урсаклин №60×3, tabletka.by от 23,67",
+      "byn": 44.1,
+      "byNote": "Урсаклин №60×3, tabletka.by от 14,7",
       "ruUrl": null,
       "byUrl": "https://tabletka.by/result/?ls=18217"
     },
@@ -249,7 +249,7 @@
     "likomastRuPack": 893.9,
     "baktistatinRu": 1042,
     "aprilUrsosan": 2804,
-    "megaUrsosan": 2875,
+    "megaUrsosan": 2893,
     "glsMaxRuPack": 538.4,
     "evalar60Ru": 935,
     "aprilProbio": 887,
