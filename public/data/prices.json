@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T14:03:24.740Z",
+  "updatedAt": "2027-01-01T14:42:13.553Z",
   "fx": {
     "scale": 100,
     "rate": 3.6095,
@@ -25,10 +25,10 @@
       "title": "Бактистатин капсулы 500 мг 60 шт., цены от 1042 ₽, купить в аптеках Смоленска, состав, отзывы, побочные действия | Мегап"
     },
     "probiologRu": {
-      "pack": 1006,
+      "pack": 1004,
       "source": "megapteka.ru",
       "url": "https://megapteka.ru/smolensk/catalog/zabolevaniya-zhkt-52/probiolog-forte-kaps-57090",
-      "title": "ПробиоЛог форте капсулы 30 шт., цены от 1006 ₽ в аптеках Смоленска, показания, побочные действия, аналоги | Мегаптека"
+      "title": "ПробиоЛог форте капсулы 30 шт., цены от 1004 ₽ в аптеках Смоленска, показания, побочные действия, аналоги | Мегаптека"
     },
     "baksetRu": {
       "pack": 716,
@@ -55,16 +55,16 @@
       "title": "Урсосан капсулы 250 мг 10 шт. в аптеках Смоленска | Мегаптека"
     },
     "glsMaxRu": {
-      "pack": 538.4,
+      "pack": 971,
       "source": "megapteka.ru",
       "url": "https://megapteka.ru/smolensk/catalog/vitaminy-i-mikroelementy-49/magnij-helat-gls-4789514",
-      "title": "Магний хелат GLS maximum капсулы 120 шт., цены от 538.4 ₽ в аптеках Смоленска, показания, побочные эффекты, аналоги | Ме"
+      "title": "Магний хелат GLS maximum капсулы 120 шт., цены от 971 ₽ в аптеках Смоленска, показания, побочные эффекты, аналоги | Мега"
     },
     "evalar60Ru": {
-      "pack": 935,
+      "pack": 1109,
       "source": "megapteka.ru",
       "url": "https://megapteka.ru/smolensk/catalog/vitaminy-i-mikroelementy-49/magnij-helat-tab-3115310",
-      "title": "Магний Хелат Эвалар таблетки 60 шт., цены от 935 ₽, купить в аптеках Смоленска, состав, аналоги, побочные действия | Мег"
+      "title": "Магний Хелат Эвалар таблетки 60 шт., цены от 1109 ₽, купить в аптеках Смоленска, состав, аналоги, побочные действия | Ме"
     },
     "likomastBy": {
       "pack": 22.98,
@@ -109,10 +109,10 @@
       "ls": 119811
     },
     "bronhomunal30Ru": {
-      "pack": 1971,
+      "pack": 1969,
       "source": "megapteka.ru",
       "url": "https://megapteka.ru/smolensk/catalog/immunomodulyatory-60/bronho-munal-kaps-7mg-33337",
-      "title": "Бронхо-мунал капсулы 7 мг 30 шт., цены от 1971 ₽, купить в аптеках Смоленска, инструкция по применению, отзывы, побочные"
+      "title": "Бронхо-мунал капсулы 7 мг 30 шт., цены от 1969 ₽, купить в аптеках Смоленска, инструкция по применению, отзывы, побочные"
     },
     "bronhomunal10Ru": {
       "pack": 665,
@@ -128,7 +128,7 @@
     },
     "aprilBronho30": {
       "pack": 1801,
-      "regular": 2180,
+      "regular": 2783,
       "source": "009.рф/Апрель",
       "url": "https://009.xn--p1ai/smolensk/product/bronho-munal_kapsuly_7_mg_n30"
     },
@@ -227,8 +227,8 @@
     {
       "id": "magnesium",
       "name": "Магний хелат (~400 мг элем./день, 2 мес.)",
-      "ruRub": 1077,
-      "ruNote": "Мегаптека GLS Max №120×2 от 538.4",
+      "ruRub": 1942,
+      "ruNote": "Мегаптека GLS Max №120×2 от 971",
       "byn": 66.06,
       "byNote": "GLS Max №120×2, tabletka.by от 33,03",
       "ruUrl": "https://megapteka.ru/smolensk/catalog/vitaminy-i-mikroelementy-49/magnij-helat-gls-4789514",
@@ -250,8 +250,8 @@
     "baktistatinRu": 1042,
     "aprilUrsosan": 2804,
     "megaUrsosan": 2893,
-    "glsMaxRuPack": 538.4,
-    "evalar60Ru": 935,
+    "glsMaxRuPack": 971,
+    "evalar60Ru": 1109,
     "aprilProbio": 887,
     "aprilBakset": 717,
     "likomastBy": 22.98,
