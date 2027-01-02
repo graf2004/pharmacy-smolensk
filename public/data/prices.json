@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T14:42:13.553Z",
+  "updatedAt": "2027-01-02T13:15:14.787Z",
   "fx": {
     "scale": 100,
     "rate": 3.6095,
@@ -13,10 +13,10 @@
   },
   "raw": {
     "likomastRu": {
-      "pack": 893.9,
+      "pack": 884,
       "source": "megapteka.ru",
       "url": "https://megapteka.ru/smolensk/catalog/akusherstvo-ginekologiya-43/likomast-kaps-n-43543",
-      "title": "Ликомаст капсулы 30 шт., цены от 893.9 ₽ в аптеках Смоленска, показания, побочные действия, отзывы | Мегаптека"
+      "title": "Ликомаст капсулы 30 шт., цены от 884 ₽ в аптеках Смоленска, показания, побочные действия, отзывы | Мегаптека"
     },
     "baktistatinRu": {
       "pack": 1042,
@@ -67,7 +67,7 @@
       "title": "Магний Хелат Эвалар таблетки 60 шт., цены от 1109 ₽, купить в аптеках Смоленска, состав, аналоги, побочные действия | Ме"
     },
     "likomastBy": {
-      "pack": 22.98,
+      "pack": 27.18,
       "source": "tabletka.by",
       "url": "https://tabletka.by/result/?ls=104159",
       "ls": 104159
@@ -167,10 +167,10 @@
     {
       "id": "likomast",
       "name": "Ликомаст 60 капс. (2×№30)",
-      "ruRub": 1788,
-      "ruNote": "Мегаптека от 893.9×2",
-      "byn": 45.96,
-      "byNote": "tabletka.by от 22,98×2",
+      "ruRub": 1768,
+      "ruNote": "Мегаптека от 884×2",
+      "byn": 54.36,
+      "byNote": "tabletka.by от 27,18×2",
       "ruUrl": "https://megapteka.ru/smolensk/catalog/akusherstvo-ginekologiya-43/likomast-kaps-n-43543",
       "byUrl": "https://tabletka.by/result/?ls=104159"
     },
@@ -246,7 +246,7 @@
     }
   ],
   "highlights": {
-    "likomastRuPack": 893.9,
+    "likomastRuPack": 884,
     "baktistatinRu": 1042,
     "aprilUrsosan": 2804,
     "megaUrsosan": 2893,
@@ -254,7 +254,7 @@
     "evalar60Ru": 1109,
     "aprilProbio": 887,
     "aprilBakset": 717,
-    "likomastBy": 22.98,
+    "likomastBy": 27.18,
     "baktistatinBy": 67.02,
     "ursosan50By": 52.33,
     "glsMaxBy": 33.03,
